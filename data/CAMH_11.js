@@ -1,0 +1,1 @@
+var json_CAMH_11 = {"type":"FeatureCollection","name":"CAMH_11","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"Longitutde":-79.42087,"Latitude":43.64318},"geometry":{"type":"Point","coordinates":[-79.420868499999983,43.643183]}}]}
